@@ -29,3 +29,6 @@
     * [Master of Table's](tema-2-sql/ddl/master-of-tables.md)
     * [Manual de creación de Tablas en Mysql (scripting)](tema-2-sql/ddl/manual-de-creacion-de-tablas-en-mysql-scripting.md)
     * [Declaración de las tablas: Las Formas Normales](tema-2-sql/ddl/declaracion-de-las-tablas-las-formas-normales.md)
+    * [SQL-cheat-sheet.pdf](tema-2-sql/ddl/sql-cheat-sheet.pdf.md)
+  * [DML](tema-2-sql/dml/README.md)
+    * [Inserts, updates y deletes.](tema-2-sql/dml/inserts-updates-y-deletes..md)

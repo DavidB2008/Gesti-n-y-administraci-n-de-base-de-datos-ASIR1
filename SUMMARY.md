@@ -33,3 +33,4 @@
   * [DML](tema-2-sql/dml/README.md)
     * [Inserts, updates y deletes.](tema-2-sql/dml/inserts-updates-y-deletes..md)
     * [Consultas comentadas - ChuletaSQL](tema-2-sql/dml/consultas-comentadas-chuletasql.md)
+    * [Consultas simples y primer JOIN](tema-2-sql/dml/consultas-simples-y-primer-join.md)

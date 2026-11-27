@@ -32,3 +32,4 @@
     * [SQL-cheat-sheet.pdf](tema-2-sql/ddl/sql-cheat-sheet.pdf.md)
   * [DML](tema-2-sql/dml/README.md)
     * [Inserts, updates y deletes.](tema-2-sql/dml/inserts-updates-y-deletes..md)
+    * [Consultas comentadas - ChuletaSQL](tema-2-sql/dml/consultas-comentadas-chuletasql.md)
